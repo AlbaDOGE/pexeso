@@ -1,66 +1,20 @@
+<!DOCTYPE html>
 <html lang="cs">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>My Little Pony — Přehled postav</title>
-<meta name="description" content="Stránka věnovaná hlavním postavám My Little Pony: Applejack, Twilight Sparkle, Pinkie Pie, Rarity.">
-<link rel="icon" href="favicon.ico">
-<link rel="stylesheet" href="css/style.css">
+    <meta charset="UTF-8">
+    <title>Pexeso</title>
+    <link rel="stylesheet" href="css/style.css">
 </head>
-<body id="page-index">
-<header class="site-header">
-<div class="brand">
-<img src="images/logo.png" alt="Logo My Little Pony — Postavy" width="64" height="64">
-<div>
-<h1 class="visually-hidden">My Little Pony — Přehled postav</h1>
-<p class="site-title">My Little Pony — Postavy</p>
-</div>
-</div>
-<nav class="main-nav" aria-label="Hlavní navigace">
-<ul>
-<li><a href="index.html" aria-current="page">Domů</a></li>
-<li><a href="applejack.html">Applejack</a></li>
-<li><a href="twilight.html">Twilight Sparkle</a></li>
-<li><a href="pinkie.html">Pinkie Pie</a></li>
-<li><a href="rarity.html">Rarity</a></li>
-</ul>
-</nav>
-</header>
+<body>
 
+<h1>Pexeso</h1><hr>
+<p>Tahy: <span id="moves">0</span></p>
 
-<main>
-<article>
-<h2>O webu</h2>
-<p>Tento malý web obsahuje shrnutí a fakta o hlavních postavách <em>My Little Pony</em>. Každá postava má svoji stránku.</p>
-</article>
+<div id="game-board"></div>
 
+<button id="reset">Nová hra</button><br>
+<img src="https://png.pngtree.com/png-vector/20251104/ourmid/pngtree-cute-christmas-gnomes-in-red-plaid-hats-holding-tree-mug-and-png-image_17893071.webp" alt="obrazek gnomu">
 
-<section class="cards">
-<h2>Vybrané postavy</h2>
-<ul>
-<li><a href="applejack.html"><img src="images/applejack.jpg" alt="Applejack — portrét"><span>Applejack</span></a></li>
-<li><a href="twilight.html"><img src="images/twilight.jpg" alt="Twilight Sparkle — portrét"><span>Twilight Sparkle</span></a></li>
-<li><a href="pinkie.html"><img src="images/pinkie.jpg" alt="Pinkie Pie — portrét"><span>Pinkie Pie</span></a></li>
-<li><a href="rarity.html"><img src="images/rarity.jpg" alt="Rarity — portrét"><span>Rarity</span></a></li>
-</ul>
-</section>
-
-
-</main>
-
-
-<footer>
-<p>Autor: Tvoje jméno — školní projekt. Obsah vytvořen pro potřeby kurzu.</p>
-</footer>
-
-
-<noscript>
-<p class="no-js">JavaScript je vypnutý — web funguje i bez JS, některá vylepšení nebudou k dispozici.</p>
-</noscript>
-
-
-<script src="js/main.js"></script>
-<script src="js/gallery.js" defer></script>
-<script src="js/stats.js" defer></script>
+<script src="js/script.js"></script>
 </body>
 </html>

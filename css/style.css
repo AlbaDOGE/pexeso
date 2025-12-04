@@ -1,0 +1,39 @@
+body {
+    font-family: sans-serif;
+    text-align: center;
+    background: #701717;
+}
+
+h1 {
+    color:  white;
+    text-shadow: 1px 1px 14px #FFFFFF;
+}
+hr {
+     border: 1.5px solid white;
+     box-shadow: 1px 1px 14px #FFFFFF;;
+     width: 30%;
+}
+#game-board {
+    width: 320px;
+    margin: 20px auto;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+}
+
+.card {
+    width: 70px;
+    height: 70px;
+    background: #446a4d;
+    color: white;
+    font-size: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+}
+
+/* otočená karta */
+.card.open {
+    background: rgb(255, 99, 99);
+}
