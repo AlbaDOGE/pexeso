@@ -1,3 +1,3 @@
 # pexeso
-pexeso
-Viletová MS2
+Vánoční pexeso
+vytvořila Viletová MS2
