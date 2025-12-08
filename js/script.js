@@ -1,9 +1,15 @@
 const board = document.getElementById("game-board");
 const movesText = document.getElementById("moves");
+const bestText = document.getElementById("best");
 
 let moves = 0;
 let openCards = [];
 let foundPairs = 0;
+let bestScore = localStorage.getItem("bestScore");
+
+if(bestScore){
+    bestText.textContent = bestScore;
+}
 
 const cards = [
   "🎄","🎄",
@@ -69,9 +75,17 @@ function checkPair(){
     openCards = [];
 
     if(foundPairs === 8){
+
+        if(!bestScore || moves < bestScore){
+            bestScore = moves;
+            localStorage.setItem("bestScore", bestScore);
+            bestText.textContent = bestScore;
+        }
+    
         setTimeout(() => {
             alert("Vyhrála jsi! Tahy: " + moves);
         }, 300);
+    
     }
 }
  else {
