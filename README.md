@@ -3,7 +3,7 @@ Vánoční pexeso <br>
 vytvořila Viletová MS2 <br>
 
 
-POPIS
+<h1>POPIS</h1>
 Vánoční pexeso je jednoduchá paměťová hra vytvořená v JavaScriptu. Hráč otáčí karty a hledá dvojice stejných vánočních symbolů.
 
 JAK HRÁT
