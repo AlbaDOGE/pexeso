@@ -1,21 +1,21 @@
-# pexeso
+# Pexeso
 Vánoční pexeso <br>
 vytvořila Viletová MS2 <br>
 
 
-<h1>POPIS</h1>
+# POPIS
 Vánoční pexeso je jednoduchá paměťová hra vytvořená v JavaScriptu. Hráč otáčí karty a hledá dvojice stejných vánočních symbolů.
 
-JAK HRÁT
+# JAK HRÁT
     
-Klikni na kartu a otoč ji.
-Klikni na druhou kartu.
-Pokud mají symboly stejné, zůstanou otevřené.
-Pokud nejsou stejné, karty se po chvíli zavřou.
-Každá otevřená dvojice se počítá jako jeden tah.
-Najdi všechny dvojice a vyhraj hru.
+Klikni na kartu a otoč ji <br>
+Klikni na druhou kartu <br>
+Pokud mají symboly stejné, zůstanou otevřené <br>
+Pokud nejsou stejné, karty se po chvíli zavřou <br>    
+Každá otevřená dvojice se počítá jako jeden tah <br>
+Najdi všechny dvojice a vyhraj hru <br>
 
-FUNKCE
+# FUNKCE
 – Náhodné míchání karet
 – Otáčení karet kliknutím
 – Kontrola shody dvojic
